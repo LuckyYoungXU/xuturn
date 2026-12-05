@@ -294,3 +294,40 @@ section { padding: 72px 0; }
   .brand span.name { display: none; }
   .lang-switch a { padding: 4px 8px; }
 }
+
+/* ---------- Featured On（收录展示，折叠徽章墙） ---------- */
+.featured-on { padding: 48px 24px 24px; }
+.featured-section { max-width: 680px; margin: 0 auto; }
+.featured-label {
+  text-align: center; font-size: 15px; font-weight: 700; color: var(--ink);
+  text-transform: uppercase; margin-bottom: 20px; letter-spacing: .06em;
+}
+.featured-badges { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: center; }
+.featured-badges.secondary { margin-top: 10px; }
+.listed-badge {
+  display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 40px;
+  font-size: 14px; color: var(--muted); transition: all .2s; text-decoration: none;
+}
+.listed-badge:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.08); border-color: #64748b; }
+.listed-badge svg { height: 22px; width: 22px; }
+.listed-badge .badge-text { font-weight: 600; color: var(--ink); }
+.featured-badges .listed-badge { margin-top: 0; height: 44px; padding: 6px 16px; }
+.featured-badges .listed-badge img,
+.featured-badges .listed-badge svg.dbadge { height: 30px; width: auto; }
+.featured-more { margin-top: 12px; text-align: center; }
+.featured-more summary {
+  list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 14px; border: 1px dashed var(--line); border-radius: 999px;
+  font-size: 13px; color: var(--muted); user-select: none;
+}
+.featured-more summary::-webkit-details-marker { display: none; }
+.featured-more summary::after { content: '▾'; font-size: 11px; }
+.featured-more[open] summary::after { content: '▴'; }
+.featured-more summary:hover { color: var(--ink); border-color: #cbd5e1; }
+.featured-more .featured-badges.secondary { margin-top: 12px; }
+@media (max-width: 768px) {
+  .featured-badges .listed-badge { height: 38px; padding: 4px 14px; }
+  .featured-badges .listed-badge img,
+  .featured-badges .listed-badge svg.dbadge { height: 26px; }
+}
