@@ -33,6 +33,8 @@ Get the latest APK from the [**Releases**](https://github.com/LuckyYoungXU/xutur
 
 > Appteka: https://appteka.store/user/566539
 
+> Itch.io: https://xuterm.itch.io/xuturn
+
 Each release ships a signed APK. After downloading, verify its checksum against the table below before installing.
 
 ## Checksums
@@ -94,6 +96,8 @@ Checksums are compared case-insensitively. If they do not match, the file was co
 > Uptodown: https://xuturn.en.uptodown.com/android
 
 > Appteka: https://appteka.store/user/566539
+
+> Itch.io: https://xuterm.itch.io/xuturn
 
 每个 Release 均附带已签名的 APK 安装包。下载后请先与下方校验码核对一致，再进行安装。
 
